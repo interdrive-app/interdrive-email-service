@@ -1,0 +1,15 @@
+POST http://localhost:3001/email
+Content-Type: application/json
+X-Api-Key: KgNCcLtfBMW/ZXJBSNN9DiSYpcwJViZB8aojJPYwISI=
+
+{
+    "to":{
+        "email":"daniel.dxdb@gmail.com",
+        "name":"Daniel Lopes"
+    },
+    "subject":"Verifique seu e-mail",
+    "template":"user_verify",
+    "data":{
+        "code":401939
+    }
+}
